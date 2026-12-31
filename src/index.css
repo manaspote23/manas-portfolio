@@ -1,0 +1,10 @@
+@import "tailwindcss";
+@theme{--color-bg:var(--bg);--color-fg:var(--fg);--color-mute:var(--mute);--color-line:var(--line);--color-card:var(--card);--color-acc:#5b7cff;--font-sans:"Instrument Sans",sans-serif;--font-display:"Bricolage Grotesque",sans-serif}
+:root{--bg:#07080c;--fg:#f4f5f8;--mute:#9aa0b0;--line:#ffffff1a;--card:#ffffff08}
+:root[data-theme=light]{--bg:#f7f8fb;--fg:#0d1020;--mute:#525a6e;--line:#0d10201f;--card:#fff}
+html{scroll-behavior:smooth}body{background:var(--bg);color:var(--fg);font-family:var(--font-sans)}
+h1,h2,h3{font-family:var(--font-display);letter-spacing:-.02em}section{scroll-margin-top:4rem}
+:focus-visible{outline:2px solid #5b7cff;outline-offset:3px}
+.grid-bg{background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:56px 56px;mask-image:radial-gradient(70% 60% at 50% 30%,#000,transparent);animation:drift 20s linear infinite}
+@keyframes drift{to{background-position:56px 56px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.grid-bg{animation:none}}
